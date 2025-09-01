@@ -1,0 +1,54 @@
+# Cursor 扩展列表
+# 在新设备上手动安装这些扩展
+
+## 已安装的扩展 (从 globalStorage 检测到的):
+
+### 开发工具
+- mhutchie.git-graph (Git 图形化工具)
+- ms-python.python (Python 支持)
+- ms-toolsai.jupyter (Jupyter Notebook 支持)
+- ms-vscode-remote.remote-ssh (远程 SSH 开发)
+- redhat.vscode-xml (XML 支持)
+- vscode-redhat-telemetry (Red Hat 遥测)
+
+## 安装方法
+
+### 方法 1: 通过 Cursor 扩展市场
+1. 按 `Cmd+Shift+X` (macOS) 或 `Ctrl+Shift+X` (Windows/Linux)
+2. 搜索扩展名称
+3. 点击安装
+
+### 方法 2: 通过命令行
+```bash
+# 使用 Cursor 命令行工具安装扩展
+cursor --install-extension mhutchie.git-graph
+cursor --install-extension ms-python.python
+cursor --install-extension ms-toolsai.jupyter
+cursor --install-extension ms-vscode-remote.remote-ssh
+cursor --install-extension redhat.vscode-xml
+```
+
+### 方法 3: 批量安装
+1. 将扩展 ID 保存到文件
+2. 使用以下脚本批量安装:
+
+```bash
+#!/bin/bash
+extensions=(
+    "mhutchie.git-graph"
+    "ms-python.python"
+    "ms-toolsai.jupyter"
+    "ms-vscode-remote.remote-ssh"
+    "redhat.vscode-xml"
+)
+
+for ext in "${extensions[@]}"; do
+    echo "安装扩展: $ext"
+    cursor --install-extension "$ext"
+done
+```
+
+## 注意事项
+- 某些扩展可能需要额外的配置
+- 扩展版本可能与原设备不同
+- 建议逐个安装并测试功能

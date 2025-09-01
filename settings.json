@@ -1,0 +1,22 @@
+{
+    "editor.tabSize": 2,
+    "editor.detectIndentation": false,
+    "window.autoDetectColorScheme": true,
+    "workbench.preferredDarkColorTheme": "Default Dark Modern",
+    "workbench.preferredLightColorTheme": "Quiet Light",
+    "files.autoSave": "onFocusChange",
+    "editor.fontLigatures": false,
+    "database-client.autoSync": true,
+    "explorer.confirmDelete": false,
+    "editor.fontSize": 13,
+    "diffEditor.ignoreTrimWhitespace": false,
+    "javascript.updateImportsOnFileMove.enabled": "always",
+    "typescript.updateImportsOnFileMove.enabled": "always",
+    "terminal.integrated.inheritEnv": false,
+    "notebook.cellToolbarLocation": {
+      "default": "right",
+      "jupyter-notebook": "right"
+    },
+    "notebook.lineNumbers": "on",
+    "explorer.confirmDragAndDrop": false
+}
